@@ -7,8 +7,8 @@ No network, no randomness, no environment reads.
 import os
 
 LINE = (
-    "BTC $49,850 Fri Dec 18 16:00 UTC: after Dec 10's $50,432-to-$46,693 "
-    "flush, crowded shorts meet thin year-end liquidity above $48,000."
+    "BTC $46,420 Fri Dec 18 16:00 UTC: Dec 15 flush to $45,055 liquidated "
+    "longs; thin year-end bids lift it toward $47,474 resistance, not through."
 )
 
 
